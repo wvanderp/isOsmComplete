@@ -12,8 +12,8 @@ export default appendCountry(
         taginfoComparisonKeyOnly(
             'FAA tags ✈️',
             'faa',
-            25366, // identifiers for airports, heliports, navigation aids and weather stations
-            'https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/Loc_ID_Search/Encodes_Decodes/',
+            19307, // US facilities in the APT_BASE table, 24 December 2026 cycle
+            'https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/',
             'Do all the airports in the US have an FAA tag?',
             ['✈️'],
             '2026-12-31',

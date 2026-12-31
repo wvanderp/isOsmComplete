@@ -662,9 +662,9 @@
   {
     "id": "f1c8d9d5c5551e805492e7e22a4adbe2531d62ff6c218e10d80c5841ee934550",
     "name": "Hydrogen refueling stations",
-    "expected": 25,
+    "expected": 21,
     "actual": 18,
-    "expectedSource": "https://duurzamemobiliteit.databank.nl/mosaic/nl-nl/elektrisch-vervoer/laad--en-tankinfrastructuur-in-nederland",
+    "expectedSource": "https://hoeveelzijner.nl/nederland/waterstoftankstations/",
     "actualSource": "taginfo",
     "tags": [
       "🚗"
@@ -775,9 +775,9 @@
   {
     "id": "9d5c0df008dd2cd881f6559e5fe5e75942d8b455ccfa7925ae091f84357d841c",
     "name": "FAA tags ✈️",
-    "expected": 25366,
+    "expected": 19307,
     "actual": 11168,
-    "expectedSource": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/Loc_ID_Search/Encodes_Decodes/",
+    "expectedSource": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
     "actualSource": "taginfo",
     "tags": [
       "✈️"

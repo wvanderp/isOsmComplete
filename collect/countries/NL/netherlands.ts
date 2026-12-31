@@ -131,8 +131,8 @@ export default appendCountry(
                 ['fuel:h70', 'yes'],
                 ['fuel:LH2', 'no']
             ],
-            25, // 2024, the latest year in the source
-            'https://duurzamemobiliteit.databank.nl/mosaic/nl-nl/elektrisch-vervoer/laad--en-tankinfrastructuur-in-nederland',
+            21, // ANWB overview, May 2026
+            'https://hoeveelzijner.nl/nederland/waterstoftankstations/',
             'Running out of gas is never fun. Especially when that gas is hydrogen. So let\'s make sure that the precious few hydrogen refueling stations are in OSM!',
             ['🚗'],
             '2026-12-31',
