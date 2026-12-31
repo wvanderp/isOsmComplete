@@ -1,26 +1,9 @@
 import appendCountry from '../../utils/appendData';
 import { taginfoComparisonKeyOnly } from '../../utils/taginfoComparisons';
-// The document is called CANADA FLIGHT SUPPLEMENT and if you search for 'FLT PLN' you can subtract the other uses
-const airportIdentifiers = [
-    // YUKON, NORTHWEST TERRITORIES, NUNAVUT
-    // https://www.navcanada.ca/en/ecfs_01_en.pdf
-    114,
-    // BRITISH COLUMBIA
-    // https://www.navcanada.ca/en/ecfs_02_en.pdf
-    206,
-    // ALBERTA, SASKATCHEWAN, MANITOBA
-    // https://www.navcanada.ca/en/ecfs_03_en.pdf
-    611,
-    // ONTARIO
-    // https://www.navcanada.ca/en/ecfs_04_en.pdf
-    434,
-    // QUEBEC
-    // https://www.navcanada.ca/en/ecfs_05_en.pdf
-    219,
-    // ATLANTIC
-    // https://www.navcanada.ca/en/ecfs_07_en.pdf
-    134
-];
+
+// Transport Canada, Transportation in Canada 2024: 545 certified + 1481 registered aerodromes.
+// The 2025 report no longer publishes this count, and the current Canada Flight Supplement is only sold by subscription.
+const aerodromes = 545 + 1481;
 
 export default appendCountry(
     'CA',
@@ -28,11 +11,11 @@ export default appendCountry(
         taginfoComparisonKeyOnly(
             'Transport Canada identifier',
             'tclid',
-            airportIdentifiers.reduce((a, b) => a + b, 0),
-            'https://www.navcanada.ca/en/ecfs_07_en.pdf',
+            aerodromes,
+            'https://tc.canada.ca/en/corporate-services/transparency/corporate-management-reporting/transportation-canada-annual-reports/transportation-canada-2024/modal-overviews',
             'Canada is a bit special and designed their own codes for airports. Fortunately, there are only a few to add.',
             ['✈️'],
-            '2025-01-05'
+            '2026-12-31'
         )
     ]
 );

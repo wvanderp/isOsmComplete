@@ -1,6 +1,7 @@
 import { CountryCodes } from '../types';
 
 const taginfoServers = {
+    CN: 'https://taginfo.geofabrik.de/asia:china',
     DE: 'https://taginfo.geofabrik.de/europe:germany',
     EU: 'https://taginfo.geofabrik.de/europe/',
     FR: 'https://taginfo.geofabrik.de/europe:france',

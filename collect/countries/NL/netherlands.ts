@@ -16,33 +16,33 @@ export default appendCountry(
             'amenity',
             'charging_station',
             // normal + fast
-            209195 + 6650,
+            234151 + 7274,
             'https://duurzamemobiliteit.databank.nl/mosaic/nl-nl/elektrisch-vervoer/laad--en-tankinfrastructuur-in-nederland',
             'Electric car charging stations will be more important than ever. The Netherlands has {{expected}} car chargers. Are they all in OSM?',
             ['🔋', '🚗'],
-            '2026-05-25',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisonMultipleTags(
             'Hospitals',
             'amenity',
             ['hospital', 'clinic'],
-            299 + 483, // hospitals + clinics
+            293 + 588, // hospitals + clinics
             'https://www.zorgkaartnederland.nl/ziekenhuis', // and https://www.zorgkaartnederland.nl/overige-kliniek
             'The Netherlands has {{expected}} hospitals and clinics. Are they all in OSM?',
             ['🏥'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Wind turbines',
             'generator:source',
             'wind',
-            2557 + 472, // land 2023 + sea 2022
-            'https://nl.wikipedia.org/wiki/Windturbines_in_Nederland', // https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70960NED/table
+            2511 + 670, // land + sea, end of 2025
+            'https://opendata.cbs.nl/statline/#/CBS/nl/dataset/82610NED/table',
             'Wind energy is the new hotness. But how hot is the current wind turbine coverage in OSM?',
             ['⚡'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
@@ -60,11 +60,11 @@ export default appendCountry(
             "Albert Heijn's",
             brandWikidata,
             ['Q1653985', 'Q78163765'],
-            1268,
-            'https://media.aholddelhaize.com/media/clkbibno/ad_ar23_interactive.pdf?t=638459189069470000',
+            1288,
+            'https://media.aholddelhaize.com/media/um1hqw4v/annual-report-2025.pdf',
             'Albert Heijn is the biggest supermarket chain in the Netherlands. Are they all in OSM?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             // use the Europe server because Albert Heijn is also in Belgium
             taginfoServerEuropa
         ),
@@ -72,22 +72,22 @@ export default appendCountry(
             'Gall & Gall',
             brandWikidata,
             'Q13639185',
-            628,
-            'https://media.aholddelhaize.com/media/clkbibno/ad_ar23_interactive.pdf?t=638459189069470000',
+            629,
+            'https://media.aholddelhaize.com/media/um1hqw4v/annual-report-2025.pdf',
             'Gall & Gall is a liquor store chain in the Netherlands. Are they all in OSM?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Etos',
             brandWikidata,
             'Q2609459',
-            523,
-            'https://media.aholddelhaize.com/media/clkbibno/ad_ar23_interactive.pdf?t=638459189069470000',
+            506,
+            'https://media.aholddelhaize.com/media/um1hqw4v/annual-report-2025.pdf',
             'Etos is a drugstore chain in the Netherlands. Are they all in OSM?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
@@ -98,18 +98,18 @@ export default appendCountry(
             'https://www.brandweer.nl/onderwerpen/sirenes/', // an other source could be: https://luchtalarmen.nl/info
             'At this critical point in time, civil defense sirens are facing extinction in The Netherlands, they deserve to be mapped.',
             ['🚒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Mailboxes in the Netherlands',
             'operator:wikidata',
             'Q5921598',
-            11000,
-            'https://nos.nl/artikel/2530705-oranje-brievenbussen-verdwijnen-op-steeds-meer-plekken',
+            9791,
+            'https://public.tableau.com/views/Post-enpakketmonitor/KWALITEITUPD', // dashboard of the regulator ACM, linked from https://www.acm.nl/nl/publicaties/omzet-pakketmarkt-stijgt-omzet-postmarkt-stabiel
             'Mailboxes are big and orange in the Netherlands. The prefect color for spotting them in OSM!',
             ['📮'],
-            '2026-05-25',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
@@ -131,11 +131,11 @@ export default appendCountry(
                 ['fuel:h70', 'yes'],
                 ['fuel:LH2', 'no']
             ],
-            25,
-            'https://duurzamemobiliteit.databank.nl/mosaic/nl-nl/elektrisch-vervoer/laad--en-tankinfrastructuur-in-nederland',
+            21, // ANWB overview, May 2026
+            'https://hoeveelzijner.nl/nederland/waterstoftankstations/',
             'Running out of gas is never fun. Especially when that gas is hydrogen. So let\'s make sure that the precious few hydrogen refueling stations are in OSM!',
             ['🚗'],
-            '2026-05-25',
+            '2026-12-31',
             taginfoServer
         ),
         // from other files

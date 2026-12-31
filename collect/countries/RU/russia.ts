@@ -12,11 +12,11 @@ export default appendCountry(
             'Pyaterochka',
             brandWikidata,
             'Q1768969',
-            21308,
-            'https://www.x5.ru/wp-content/uploads/reports/2023/en/financial-statements/',
+            26192,
+            'https://www.x5.ru/wp-content/uploads/2026/10/q3_2026_trading_update_eng.pdf',
             'Pyaterochka (Пятёрочка), literally translated to "Five", is a Russian convenience store. There should be {{expected}} of them in OSM.',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisonMultipleTags(

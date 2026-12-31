@@ -1,6 +1,6 @@
 import axios from 'axios';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { countCsvRows, countPharmacies, pharmacySource } from '../../../../collect/countries/IT/italyData';
+import { countCsvRows, countGasStations, countPharmacies, pharmacySource } from '../../../../collect/countries/IT/italyData';
 
 vi.mock('axios');
 const get = vi.mocked(axios.get);
@@ -17,9 +17,9 @@ describe('Italian CSV counts', () => {
         expect(await countCsvRows('https://example.com/data.csv')).toBe(1);
     });
 
-    it('skips the fuel refresh timestamp before parsing the header', async () => {
-        get.mockResolvedValue({ data: 'Updated 01/11/2026\nid;name\n1;A\n2;B\n' });
-        expect(await countCsvRows('https://example.com/fuel.csv', 2)).toBe(2);
+    it('counts pipe-separated gas stations with stray quotes and pipes after the refresh timestamp', async () => {
+        get.mockResolvedValue({ data: 'Estrazione del 2026-12-29\nid|name|town\n1|"DA MARIO" S.R.L.|ROMA\n2|BAR "SPORT|LUCCA\n3|Q8 | NORD|PISA\n' });
+        expect(await countGasStations()).toBe(3);
     });
 
     it('counts a header-only CSV as zero', async () => {

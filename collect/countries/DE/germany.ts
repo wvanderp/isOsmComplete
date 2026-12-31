@@ -12,22 +12,22 @@ export default appendCountry(
             'REWE',
             brandWikidata,
             'Q16968817',
-            3674 + 16, // 3674 + 16 convenience stores
-            'https://www.rewe-group.com/content/uploads/2024/05/rewe-financal-report-31.12.2023.pdf?t=2024052702',
+            3800, // rounded by REWE Group
+            'https://www.rewe-group.com/content/uploads/2026/09/Digitale-Expansionsbroschuer-2026.pdf?t=2026091409',
             'Are all the REWE stores in OSM?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'PENNY',
             brandWikidata,
             'Q284688',
-            2123,
-            'https://www.rewe-group.com/content/uploads/2024/05/rewe-financal-report-31.12.2023.pdf?t=2024052702',
+            2122,
+            'https://www.rewe-group.com/content/uploads/2026/05/RZF-Finanzbericht-31.12.2025_final_DE.pdf',
             'Are all the PENNY stores in OSM?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         )
     ]

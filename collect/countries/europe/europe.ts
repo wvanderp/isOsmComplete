@@ -47,7 +47,7 @@ export default appendCountry(
             'https://www.fastnedcharging.com/en/locations',
             'Fastned is a provider of charging stations in Europe. What is the charge of Fastneds network in OSM?',
             ['🔋', '🚗'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         )(),
 

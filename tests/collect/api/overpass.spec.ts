@@ -84,6 +84,17 @@ describe('overpassRawQuery', () => {
         expect(delayMock).toHaveBeenCalledTimes(3);
     });
 
+    it('moves on to the next endpoint when a server is unreachable', async () => {
+        overpassJsonMock
+            .mockRejectedValueOnce(new TypeError('fetch failed'))
+            .mockResolvedValueOnce({ elements: [{ tags: { total: '12' } }] });
+
+        await expect(overpassRawQuery(query)).resolves.toBe(12);
+
+        expect(getAttemptedEndpoints()).toEqual(overpassEndpoints.slice(0, 2));
+        expect(delayMock).not.toHaveBeenCalled();
+    });
+
     it('rethrows the rate limit error after every endpoint is exhausted', async () => {
         overpassJsonMock.mockRejectedValue(new OverpassRateLimitError());
 

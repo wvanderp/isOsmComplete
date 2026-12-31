@@ -89,6 +89,11 @@ function isRetryableOverpassError(error: unknown): boolean {
     return statusCode !== undefined && RETRYABLE_STATUS_CODES.has(statusCode);
 }
 
+// fetch() rejects with a TypeError when it cannot reach a server at all (DNS, refused or timed out connections).
+function isNetworkError(error: unknown): boolean {
+    return error instanceof TypeError && error.message === 'fetch failed';
+}
+
 async function callApi(query: string): Promise<number> {
     const attemptsPerEndpoint = MAX_RATE_LIMIT_RETRIES_PER_ENDPOINT + 1;
     let lastRetryableError: unknown;
@@ -129,6 +134,11 @@ async function callEndpoint(
 
             return { ok: true, count: Number(count) };
         } catch (error) {
+            if (isNetworkError(error)) {
+                console.warn(`[overpass] ${endpoint} is unreachable. Trying next endpoint.`);
+                return { ok: false, error };
+            }
+
             if (!isRetryableOverpassError(error)) {
                 throw error;
             }

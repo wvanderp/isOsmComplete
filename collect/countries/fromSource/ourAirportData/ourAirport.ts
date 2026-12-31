@@ -62,7 +62,7 @@ export default appendCountry(
             airportCsvUrl,
             'The number of airports with IATA codes in OSM',
             ['✈️'],
-            '2025-01-05'
+            '2026-12-31'
         )(),
         async () => taginfoComparisonKeyOnly(
             'Airports with ICAO codes ✈️',
@@ -71,7 +71,7 @@ export default appendCountry(
             airportCsvUrl,
             'The number of airports with ICAO codes in OSM',
             ['✈️'],
-            '2025-01-05'
+            '2026-12-31'
         )(),
         async () => taginfoComparisonMultipleTags(
             'Match OurAirports on airports',
@@ -81,7 +81,7 @@ export default appendCountry(
             airportCsvUrl,
             'OurAirports is a crowdsourced database of airports. Let\'s see if OSM can add something to it.',
             ['✈️'],
-            '2025-01-05'
+            '2026-12-31'
         )()
     ]
 );
