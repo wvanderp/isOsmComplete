@@ -291,9 +291,9 @@
   {
     "id": "dace299682b6e90a3ec0b6e29d2ea57da76e3a7f30223cc01164bad12ae8f7d2",
     "name": "Train stations in China",
-    "expected": 3435,
+    "expected": 5647,
     "actual": 5786,
-    "expectedSource": "https://kyfw.12306.cn/otn/resources/js/framework/station_name.js",
+    "expectedSource": "https://ec.95306.cn/",
     "actualSource": "overpass",
     "tags": [
       "🚂"

@@ -13,8 +13,11 @@ export default appendCountry(
             'Train stations in China',
             [['railway', 'station'], ['train', 'yes']],
             'and',
-            3440 - 5, // passenger stations bookable on 12306, the official ticket site, minus 5 in Laos
-            'https://kyfw.12306.cn/otn/resources/js/framework/station_name.js',
+            // All stations open for passengers or freight, merged by name from the two official lists of China Railway:
+            // - passenger: https://kyfw.12306.cn/otn/resources/js/framework/station_name.js (3434, without 6 in Laos)
+            // - freight: POST {"q":"","ljdm":"","limit":20000} to https://ec.95306.cn/api/zd/vizm/queryZms (3638, without 12 border points marked 境)
+            5647, // 1425 stations are on both lists
+            'https://ec.95306.cn/',
             'China transports a lot of people by train. Can they find their stations in OSM?',
             ['🚂'],
             '2026-12-31',
