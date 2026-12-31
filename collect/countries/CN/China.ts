@@ -13,9 +13,8 @@ export default appendCountry(
             'Train stations in China',
             [['railway', 'station'], ['train', 'yes']],
             'and',
-            3251, // stations with a passenger train calling on 2026-10-31, from the 12306 timetable
-            // eslint-disable-next-line sonarjs/no-clear-text-protocols -- the site has no HTTPS
-            'http://www.5gh.org.cn/Report/2026/Railway.html',
+            3440 - 5, // passenger stations bookable on 12306, the official ticket site, minus 5 in Laos
+            'https://kyfw.12306.cn/otn/resources/js/framework/station_name.js',
             'China transports a lot of people by train. Can they find their stations in OSM?',
             ['🚂'],
             '2026-12-31',
@@ -26,7 +25,7 @@ export default appendCountry(
             'generator:source',
             'coal',
             3335, // operating units of 30 MW or more, July 2026
-            'https://greencalculus.com/standards/global-energy-monitor/', // country table of the Global Coal Plant Tracker
+            'https://docs.google.com/spreadsheets/d/1a4biyQQ92xn1R0ptwXtmp3GKQtm6HnBr7P2vXptXA9k/edit', // `Coal Plants by Country (Units)` on https://globalenergymonitor.org/projects/global-coal-plant-tracker
             "Coal is a big part of China's energy production. Reducing carbon emissions means reducing coal power plants. Can OSM help with that?",
             ['⚡'],
             '2026-12-31',

@@ -106,7 +106,7 @@ export default appendCountry(
             'operator:wikidata',
             'Q5921598',
             9791,
-            'https://datagraver.com/brievenbussen-nederland/',
+            'https://public.tableau.com/views/Post-enpakketmonitor/KWALITEITUPD', // dashboard of the regulator ACM, linked from https://www.acm.nl/nl/publicaties/omzet-pakketmarkt-stijgt-omzet-postmarkt-stabiel
             'Mailboxes are big and orange in the Netherlands. The prefect color for spotting them in OSM!',
             ['📮'],
             '2026-12-31',
@@ -116,11 +116,11 @@ export default appendCountry(
             'Surveillance cameras in the Netherlands',
             'surveillance:type',
             'camera',
-            360000,
-            'https://beveiligingnieuws.nl/camera-in-beeld-groeit-naar-ruim-360-000-geregistreerde-cameras/',
+            338751,
+            'https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?id=2024D47535&did=2024D47535',
             'Is the Netherlands turning into a surveillance state? Let\'s make sure that we know if it does!',
             ['👀'],
-            '2026-12-31',
+            '2026-05-25',
             taginfoServer
         ),
         taginfoComparisonMultipleKeyValuePairs(
@@ -131,8 +131,8 @@ export default appendCountry(
                 ['fuel:h70', 'yes'],
                 ['fuel:LH2', 'no']
             ],
-            21, // ANWB overview, May 2026
-            'https://hoeveelzijner.nl/nederland/waterstoftankstations/',
+            25, // 2024, the latest year in the source
+            'https://duurzamemobiliteit.databank.nl/mosaic/nl-nl/elektrisch-vervoer/laad--en-tankinfrastructuur-in-nederland',
             'Running out of gas is never fun. Especially when that gas is hydrogen. So let\'s make sure that the precious few hydrogen refueling stations are in OSM!',
             ['🚗'],
             '2026-12-31',

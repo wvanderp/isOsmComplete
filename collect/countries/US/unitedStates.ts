@@ -12,8 +12,8 @@ export default appendCountry(
         taginfoComparisonKeyOnly(
             'FAA tags ✈️',
             'faa',
-            19307, // US facilities in the APT_BASE table, 24 December 2026 cycle
-            'https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/',
+            25366, // identifiers for airports, heliports, navigation aids and weather stations
+            'https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/Loc_ID_Search/Encodes_Decodes/',
             'Do all the airports in the US have an FAA tag?',
             ['✈️'],
             '2026-12-31',
@@ -82,8 +82,8 @@ export default appendCountry(
             'Walgreens',
             brandWikidata,
             'Q1591889',
-            8000, // rounded; Walgreens is private since 2025 and no longer publishes store counts
-            'https://drugstorenews.com/walgreens-reportedly-closing-fewer-stores-planned',
+            8000, // rounded by Walgreens
+            'https://corporate.walgreens.com/about-us/',
             'Walgreens is the second largest pharmacy store chain in the US. Are all the Walgreens stores in the US tagged?',
             ['🛒', '🏥'],
             '2026-12-31',
@@ -116,7 +116,7 @@ export default appendCountry(
             'manufacturer:wikidata',
             'Q108485435',
             120000,
-            'https://www.livenowfox.com/news/flock-cameras-targeted-vandals-us',
+            'https://www.flocksafety.com/blog/the-price-of-free-lpr',
             'Flock Safety operates a network of {{expected}} ALPR cameras across the US, giving law enforcement access to location tracking. These surveillance cameras should be documented in OSM!',
             ['👀', '⚖️', '🚗'],
             '2026-12-31',

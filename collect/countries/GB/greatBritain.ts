@@ -14,7 +14,7 @@ export default appendCountry(
             'amenity',
             'pub',
             44650,
-            'https://researchbriefings.files.parliament.uk/documents/CBP-10333/CBP-10333.pdf', // BBPA count for 2025
+            'https://www.beerandpub.com/news-research/data-statistics/', // see the `UK pub numbers` chart, 2025
             'Are all the locations for Britain\'s favorite pastime in OSM?',
             ['🍺', '🛒'],
             '2026-12-31',
@@ -52,8 +52,8 @@ export default appendCountry(
             'National Car Parks',
             operatorWikidata,
             'Q6971273',
-            93 + 52, // sites bought out of administration in October 2026 + sites rebranded to NCP
-            'https://en.wikipedia.org/wiki/National_Car_Parks',
+            145, // portfolio after the buyout from administration in October 2026; NCP no longer publishes a count
+            'https://www.placemidlands.co.uk/martin-property-group-buys-ncp-out-of-administration/',
             'NCP claims to sprinkle "beautiful" parking spots all over Britain. Fancy using OSM to uncover the one they deem closest to your majestic presence?',
             ['🚗'],
             '2026-12-31',

@@ -13,7 +13,7 @@ export default appendCountry(
             brandWikidata,
             'Q1768969',
             26192,
-            'https://wineretail.info/torgovlya/2026/10/16/x5-obyavlyaet-o-roste-vyiruchki-na-130-v-3-kv.-2026-g/', // repost of the X5 press release
+            'https://www.x5.ru/wp-content/uploads/2026/10/q3_2026_trading_update_eng.pdf',
             'Pyaterochka (Пятёрочка), literally translated to "Five", is a Russian convenience store. There should be {{expected}} of them in OSM.',
             ['🛒'],
             '2026-12-31',
