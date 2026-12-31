@@ -13,22 +13,23 @@ export default appendCountry(
             'Train stations in China',
             [['railway', 'station'], ['train', 'yes']],
             'and',
-            5470,
-            'https://en.wikipedia.org/wiki/Rail_transport_in_China#cite_note-CNCRCC-4',
+            3251, // stations with a passenger train calling on 2026-10-31, from the 12306 timetable
+            // eslint-disable-next-line sonarjs/no-clear-text-protocols -- the site has no HTTPS
+            'http://www.5gh.org.cn/Report/2026/Railway.html',
             'China transports a lot of people by train. Can they find their stations in OSM?',
             ['🚂'],
-            '2026-05-25',
+            '2026-12-31',
             chinaArea
         ),
         taginfoComparisons(
             'Coal power plants in China',
             'generator:source',
             'coal',
-            3317, // operating only
-            'https://globalenergymonitor.org/projects/global-coal-plant-tracker?popup=2628',
+            3335, // operating units of 30 MW or more, July 2026
+            'https://greencalculus.com/standards/global-energy-monitor/', // country table of the Global Coal Plant Tracker
             "Coal is a big part of China's energy production. Reducing carbon emissions means reducing coal power plants. Can OSM help with that?",
             ['⚡'],
-            '2026-05-25',
+            '2026-12-31',
             taginfoServer
         )
     ]

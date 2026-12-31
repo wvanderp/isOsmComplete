@@ -12,90 +12,92 @@ export default appendCountry(
         taginfoComparisonKeyOnly(
             'FAA tags ✈️',
             'faa',
-            26697,
-            'https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/Loc_ID_Search/Encodes_Decodes/',
+            19307, // US facilities in the APT_BASE table, 24 December 2026 cycle
+            'https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/',
             'Do all the airports in the US have an FAA tag?',
             ['✈️'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Walmart',
             brandWikidata,
             'Q483551',
-            4606, // only in the US
+            4608, // only in the US
             'https://corporate.walmart.com/about/location-facts',
             'Walmart is the largest company in the world by revenue. Are all the Walmart stores in the US tagged?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Sam\'s club',
             brandWikidata,
             'Q1972120',
-            600, // only in the US
+            603, // only in the US
             'https://corporate.walmart.com/about/location-facts',
             'Sam\'s Club is a membership-only retail warehouse club. Are all of Sam\'s Clubhouses in the US tagged?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Dollar General',
             brandWikidata,
             'Q145168', // DG Market, DGX not in Wikidata
-            20345, // combining Dollar General, DG Market, DGX and pOpshelf
-            'https://investor.dollargeneral.com/websites/dollargeneral/English/0/investor-relations.html',
+            21220, // combining Dollar General, DG Market, DGX and pOpshelf
+            'https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm',
             'This general store, also known as DG Market, DGX, and pOpshelf, sells everything for $1. How much money would we have if we got a dollar for every Dollar General store on the map?',
             ['🛒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisonMultipleTags(
             'Dollar Tree & Family Dollar',
             brandWikidata,
             ['Q5289230', 'Q5433101'],
-            8415 + 8359, // dollar tree and family dollar
+            // Dollar Tree (October 2026) + Family Dollar, which was sold in 2025 and is counted from its store locator:
+            // https://www.aol.ca/articles/family-dollar-basically-gone-heres-103000000.html
+            9511 + 7061,
             // https://corporate.dollartree.com/investors/financial-information/annual-reports-proxies
-            'https://corporate.dollartree.com/_assets/_4a3a5283aa3f850b49f9ea2652af1540/dollartreeinfo/db/893/10332/annual_report/2023+Annual+Report+PDF+Version+for+IR+Website+v3.0.pdf',
+            'https://corporate.dollartree.com/_assets/_ae74690d91902e7e7b10313fa24e2142/dollartreeinfo/news/2026-11-24_Dollar_Tree_Inc_Reports_Third_Quarter_313.pdf',
             'Dollar Trees pop out of the ground like... trees. Its sister, Family Dollar, can be compared to rabbits. But are these Family Dollar & Dollar Trees documented?',
             ['🛒'],
-            '2025-01-14'
+            '2026-12-31'
             // using the worldwide taginfo server because they are located in us and canada
         ),
         taginfoComparisons(
             'CVS',
             brandWikidata,
             'Q2078880',
-            9395, // locations + embedded pharmacies
-            // from https://investors.cvshealth.com/investors/financial-information/sec-filings/default.aspx (search for `Total stores`)
-            'https://d18rn0p25nwr6d.cloudfront.net/CIK-0000064803/28e54055-44dd-4a6d-a517-6ffc18161213.pdf',
+            9000, // rounded by CVS
+            // from https://investors.cvshealth.com/investors/financial-information/sec-filings/default.aspx (search for `retail locations`)
+            'https://s206.q4cdn.com/752775519/files/content_files/Q3-2026-Form-10-Q.pdf',
             'Having a pharmacy in every corner of the US is a great thing. Does every corner of OSM have a CVS pharmacy?',
             ['🛒', '🏥'],
-            '2025-01-14',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Walgreens',
             brandWikidata,
             'Q1591889',
-            8560, // only in the US
-            'https://investor.walgreensbootsalliance.com/static-files/6ff421c2-4c3c-4da6-bc84-158a9be81e61', // from https://investor.walgreensbootsalliance.com/home/default.aspx (search for `Retail stores and healthcare locations`)
+            8000, // rounded; Walgreens is private since 2025 and no longer publishes store counts
+            'https://drugstorenews.com/walgreens-reportedly-closing-fewer-stores-planned',
             'Walgreens is the second largest pharmacy store chain in the US. Are all the Walgreens stores in the US tagged?',
             ['🛒', '🏥'],
-            '2025-02-02',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Pharmacies in the US of A',
             healthcare,
             pharmacy,
-            40000,
-            'https://investor.walgreensbootsalliance.com/static-files/6ff421c2-4c3c-4da6-bc84-158a9be81e61', // from https://investor.walgreensbootsalliance.com/home/default.aspx
+            51300, // 18,988 independents are nearly 37% of all retail pharmacies
+            'https://ncpa.org/newsroom/news-releases/2026/10/04/ncpa-releases-2026-digest-report',
             'There are a lot of places to pay too much for your medicine in the US. But can you find them in OSM?',
             ['🛒', '🏥'],
-            '2025-02-02',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
@@ -113,11 +115,11 @@ export default appendCountry(
             'Flock Safety ALPR',
             'manufacturer:wikidata',
             'Q108485435',
-            90000,
-            'https://data.aclum.org/2025/10/07/flock-gives-law-enforcement-all-over-the-country-access-to-your-location/',
-            'Flock Safety operates a network of ~90,000 ALPR cameras across the US, giving law enforcement access to location tracking. These surveillance cameras should be documented in OSM!',
+            120000,
+            'https://www.livenowfox.com/news/flock-cameras-targeted-vandals-us',
+            'Flock Safety operates a network of {{expected}} ALPR cameras across the US, giving law enforcement access to location tracking. These surveillance cameras should be documented in OSM!',
             ['👀', '⚖️', '🚗'],
-            '2025-12-07',
+            '2026-12-31',
             taginfoServer
         ),
 

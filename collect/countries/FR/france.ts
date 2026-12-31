@@ -1,4 +1,5 @@
 import axios from 'axios';
+import { countChargingStations } from './chargingStations';
 import appendCountry, { appendThanks } from '../../utils/appendData';
 import { bakery, shop } from '../../utils/osmTags';
 import taginfoServers from '../../utils/tagInfoServers';
@@ -18,12 +19,6 @@ async function getRailStationsCount(): Promise<number> {
     return railStationsResponse.data.meta.total;
 }
 
-async function getChargingStationsCount(): Promise<number> {
-    const url = 'https://tabular-api.data.gouv.fr/api/resources/eb76d20a-8501-400e-b336-d85724de5435/data/';
-    const result = await axios.get<{ 'meta': { 'total': number } }>(url);
-    return result.data.meta.total;
-}
-
 export default appendCountry(
     'FR',
     [
@@ -32,11 +27,11 @@ export default appendCountry(
                 'Bakeries in France 🇫🇷',
                 shop,
                 bakery,
-                57300,
-                'https://github.com/wvanderp/isOsmComplete/issues/1',
+                50122,
+                'https://www.insee.fr/fr/statistiques/9022155?geo=FE-1',
                 'Tu aimes les baguettes? 🥖🥖🥖 Then you better make sure that OSM knows where the nearest bakery is.',
                 ['🛒'],
-                '2025-01-05',
+                '2026-12-31',
                 taginfoServer
             ),
             'Merci beaucoup à [@Binnette](https://github.com/Binnette) for the suggestion and for providing the data!'
@@ -48,9 +43,9 @@ export default appendCountry(
                 'boules',
                 await getBoulodromesCount(),
                 'https://equipements.sports.gouv.fr/api/explore/v2.1/catalog/datasets/data-es/records?limit=0&refine=equip_type_famille%3A%22Boulodrome%22',
-                'The French government says there are 28,664 places to play boules. OSM is still rolling towards that number. Vive la pétanque!',
+                'The French government says there are {{expected}} places to play boules. OSM is still rolling towards that number. Vive la pétanque!',
                 ['🎱'],
-                '2025-05-28',
+                '2026-12-31',
                 taginfoServer
             )(),
             'Thanks again to [@Binnette](https://github.com/Binnette) for reading through French government datasets and suggesting this one!'
@@ -63,7 +58,7 @@ export default appendCountry(
                 'https://www.data.gouv.fr/datasets/gares-de-voyageurs-1/',
                 'All aboard! 🚂 The French government tracks {{expected}} rail stations across France. Let\'s make sure they\'re all mapped in OSM!',
                 ['🚂'],
-                '2025-12-07',
+                '2026-12-31',
                 taginfoServer
             )(),
             'And another thanks to [@Binnette](https://github.com/Binnette) for this suggestion as well!'
@@ -73,11 +68,12 @@ export default appendCountry(
                 'Electric vehicle charging stations in France 🇫🇷',
                 'amenity',
                 'charging_station',
-                await getChargingStationsCount(),
+                await countChargingStations(),
                 'https://www.data.gouv.fr/datasets/base-nationale-des-irve-infrastructures-de-recharge-pour-vehicules-electriques/',
                 'The French government maintains a database of EV charging infrastructure. OSM is charging towards full coverage! ⚡',
                 ['🔋', '🚗'],
-                '2025-12-07'
+                '2026-12-31',
+                taginfoServer
             )(),
             'Thanks to [@Binnette](https://github.com/Binnette) for finding this dataset! 🚗⚡'
         )

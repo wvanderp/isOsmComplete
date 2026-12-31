@@ -55,7 +55,7 @@ export default appendCountry(
             'museum',
             'The number of museums in the world',
             ['🏛️', '🎨'],
-            '2025-01-05'
+            '2026-12-31'
         ),
         wikidataComparison(
             'Zoos',
@@ -64,7 +64,7 @@ export default appendCountry(
             'zoo',
             'The number of zoos in the world',
             ['🦁'],
-            '2025-01-05'
+            '2026-12-31'
         ),
         wikidataComparison(
             'Aquariums',
@@ -73,7 +73,7 @@ export default appendCountry(
             'aquarium',
             'The number of aquariums in the world',
             ['🦁'],
-            '2025-01-05'
+            '2026-12-31'
         ),
         wikidataComparison(
             'Museum ships',
@@ -82,7 +82,7 @@ export default appendCountry(
             'ship',
             'The number of museum ships in the world',
             ['🚢', '🏛️'],
-            '2025-01-05'
+            '2026-12-31'
         )
     ]
 );

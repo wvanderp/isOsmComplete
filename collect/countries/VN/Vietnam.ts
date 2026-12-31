@@ -12,11 +12,11 @@ export default appendCountry(
             'McDonald\'s in Vietnam',
             brandWikidata,
             ['Q38076', 'Q12061542'],
-            59,
-            'https://mcdonalds.vn/cua-hang.html', // Counted by hand
+            49,
+            'https://franx.vn/tin-tuc/mcdonalds-viet-nam-49-len-150-cua-hang',
             'McDonald\'s was never able to enter the Vietnamese market. They only managed to open {{expected}} stores. To console them, we should have them all in OSM.',
             ['🍔', '🛒'],
-            '2026-05-25',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(

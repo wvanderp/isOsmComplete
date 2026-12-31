@@ -57,11 +57,6 @@ const courthousesExpected = [
     1
 ].reduce((a, b) => a + b, 0);
 
-// Utility to get the average of an array
-function averageToInt(array: number[]): number {
-    return Math.round(array.reduce((a, b) => a + b, 0) / array.length);
-}
-
 // Get the number of police stations in the Netherlands
 async function getPoliceStations(): Promise<number> {
     // Politiebureaus
@@ -116,36 +111,30 @@ export default appendCountry(
             'https://api.politie.nl/v4/politiebureaus/all',
             'The Netherlands has {{expected}} police stations. Are they all in OSM?',
             ['⚖️'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         )(),
         taginfoComparisons(
             'Fire stations in the Netherlands',
             'amenity',
             'fire_station',
-            961,
+            960,
             // Click on all links and count the fire stations
             'https://kerncijfers.nipv.nl/mosaic/kerncijfers-veiligheidsregio-s/kerncijfers-kazernes',
             'The Netherlands has {{expected}} fire stations. Are they all in OSM?',
             ['🚒'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         ),
         taginfoComparisons(
             'Prisons in the Netherlands',
             'amenity',
             'prison',
-            // There are multiple sources. We combine multiple sources to get an average.
-            // https://www.dji.nl/over-dji
-            // https://www.dji.nl/locaties
-            // https://nl.wikipedia.org/wiki/Dienst_Justiti%C3%ABle_Inrichtingen#Overzicht_inrichtingen_DJI
-            // https://experience.geowebonline.nl/Geocortex/Viewer/?app=b5bf572c74e54b0c9574d435afd9d6ce
-            averageToInt([50, 55, 41, 40]),
-            // Click on all links and count the prisons
-            'https://www.dji.nl/locaties',
+            50, // "Met 50 locaties verspreid over het land"
+            'https://www.dji.nl/over-dji',
             'The Netherlands has {{expected}} prisons. Are they all in OSM?',
             ['⚖️'],
-            '2025-01-05',
+            '2026-12-31',
             taginfoServer
         )
     ]
